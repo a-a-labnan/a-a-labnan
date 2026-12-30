@@ -1,0 +1,46 @@
+name: Dhaka greeting
+
+# Keeps greeting/now.svg, the last image in the README, matched to the time of day in Dhaka (UTC+6).
+
+on:
+  schedule:
+    # 05:05, 12:05, 17:05 and 20:05 in Dhaka, with a second try 30 minutes later
+    - cron: "5,35 23,6,11,14 * * *"
+  push:
+    branches: [main]
+    paths: ["greeting/**", ".github/workflows/greeting.yml"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: greeting
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Show the scene for this time of day
+        run: |
+          hour=$(TZ=Asia/Dhaka date +%-H)
+          if   [ "$hour" -ge 5  ] && [ "$hour" -lt 12 ]; then scene=morning
+          elif [ "$hour" -ge 12 ] && [ "$hour" -lt 17 ]; then scene=afternoon
+          elif [ "$hour" -ge 17 ] && [ "$hour" -lt 20 ]; then scene=evening
+          else scene=night
+          fi
+          echo "Dhaka hour $hour: $scene"
+
+          cp "greeting/$scene.svg" greeting/now.svg
+          if git diff --quiet -- greeting/now.svg; then
+            echo "Already showing $scene"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -q -m "Good $scene from Dhaka" -- greeting/now.svg
+          git push -q origin HEAD:main || { git pull -q --rebase origin main && git push -q origin HEAD:main; }

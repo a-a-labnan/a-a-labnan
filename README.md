@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./banner.svg" alt="K.B.M. Arak Ayman Labnan — Software Engineer, Mobile" width="100%">
+  <img src="./city.svg" alt="Dusk in Dhaka. Apartment windows light up to spell Labnan. K.B.M. Arak Ayman Labnan, software engineer, mobile." width="100%">
 </div>
 
 <div align="center">
@@ -17,8 +17,9 @@ Concept to store release — no seams, no "that's the other team's problem."
 
 <br>
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-see_the_work-ffb938?style=for-the-badge&logo=googlechrome&logoColor=fca311&labelColor=0d1526)](https://labnan-portfolio.vercel.app/)
 [![Play Store](https://img.shields.io/badge/Google_Play-2_apps_live-14213d?style=for-the-badge&logo=googleplay&logoColor=fca311&labelColor=0d1526)](https://play.google.com/store/apps/details?id=com.zuhabul.propertystudio)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-labnan--cse-14213d?style=for-the-badge&logo=linkedin&logoColor=fca311&labelColor=0d1526)](https://www.linkedin.com/in/labnan-cse/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-labnan--cse-14213d?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyBmaWxsPSIjZmNhMzExIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI%2BPHBhdGggZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B&labelColor=0d1526)](https://www.linkedin.com/in/labnan-cse/)
 [![Email](https://img.shields.io/badge/Email-labnan.cse-14213d?style=for-the-badge&logo=gmail&logoColor=fca311&labelColor=0d1526)](mailto:labnan.cse@gmail.com)
 
 </div>
@@ -26,7 +27,7 @@ Concept to store release — no seams, no "that's the other team's problem."
 <img src="./divider.svg" width="100%" alt="">
 
 <div align="center">
-  <img src="./impact.svg" alt="2 apps live on Google Play · 1K+ installs · 5 years: 3 breaking, 2 building · 13 API modules shipped solo" width="100%">
+  <img src="./signs.svg" alt="2 apps live on Google Play · 1K+ installs · 5 years: 3 breaking, 2 building · 13 API modules shipped solo" width="100%">
 </div>
 
 <img src="./divider.svg" width="100%" alt="">
@@ -34,6 +35,12 @@ Concept to store release — no seams, no "that's the other team's problem."
 ## Both sides of the API
 
 Most mobile developers stop at the network boundary. I own what's on the other side of it — which is why the discount engine lives on the server where it belongs, and the client stays thin enough to reason about.
+
+<img src="./bridge.svg" width="100%" alt="A bridge between two towers: requests drive from the Flutter client to the FastAPI service and responses drive back, with PostgreSQL underneath.">
+
+<details>
+<summary><b>See it as a diagram</b></summary>
+<br>
 
 ```mermaid
 flowchart LR
@@ -61,6 +68,8 @@ flowchart LR
   class RT,DL,OR a
   class PG db
 ```
+
+</details>
 
 Same layering on both sides — because Clean Architecture shouldn't stop at the network call.
 
@@ -283,11 +292,8 @@ Placed **4th in C programming** at the DIU Take-off Programming Contest, Summer 
 
 <div align="center">
 
-**Currently** deepening Clean Architecture in Flutter and building out the FastAPI side of the stack.<br>
-**Open to** remote work with international teams.
-
-<br>
-
-[![Email](https://img.shields.io/badge/Say_hello-labnan.cse@gmail.com-fca311?style=for-the-badge&logo=gmail&logoColor=0d1526&labelColor=14213d)](mailto:labnan.cse@gmail.com)
+**Currently** deepening Clean Architecture in Flutter and building out the FastAPI side of the stack.
 
 </div>
+
+<a href="mailto:labnan.cse@gmail.com"><img src="./greeting/now.svg" width="100%" alt="A greeting from Dhaka that changes with the time of day. Open to remote work with international teams. Email labnan.cse@gmail.com"></a>
