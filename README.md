@@ -296,4 +296,4 @@ Placed **4th in C programming** at the DIU Take-off Programming Contest, Summer 
 
 </div>
 
-<a href="mailto:labnan.cse@gmail.com"><img src="./greeting/now.svg" width="100%" alt="A greeting from Dhaka that changes with the time of day. Open to remote work with international teams. Email labnan.cse@gmail.com"></a>
+<a href="mailto:labnan.cse@gmail.com"><img src="https://labnan-portfolio.vercel.app/api/greeting" width="100%" alt="A greeting from Dhaka that changes with the time of day. Open to remote work with international teams. Email labnan.cse@gmail.com"></a>
